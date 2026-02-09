@@ -26,7 +26,7 @@ No external dependencies required — pure Python 3.
 1. Download the script:
 
 ```bash
-curl -o migrate_agents.py https://your-repo-url/migrate_agents.py
+curl -o migrate_agents.py https://github.com/Arkessiah/agentsmigrator.git
 ```
 
 2. Make it executable (optional):
