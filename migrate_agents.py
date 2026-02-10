@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """
 ╔══════════════════════════════════════════════════════════════════╗
-║        AgentMigrator - Claude Code → OpenCode Migrator v2.1     ║
+║        AgentMigrator - Claude Code → OpenCode Migrator v2.1      ║
 ║                                                                  ║
 ║  Phase 1: Migrate custom Agents                                  ║
 ║  Phase 2: Migrate Skills (directories + scripts + resources)     ║
-║                                                                  ║
-║  Author: Obsidiaan Tech Consultancy                              ║
+║                                                                  ║                            ║
 ╚══════════════════════════════════════════════════════════════════╝
 
 Usage:
